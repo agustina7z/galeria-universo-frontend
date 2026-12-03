@@ -1,0 +1,90 @@
+:root {
+  --bg-nocturno: #0b0b10;
+  --bg-carbon: #14141c;
+}
+
+body {
+  background-color: var(--bg-nocturno);
+  color: #f1f5f9;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  transition: background 0.6s ease;
+}
+
+.font-monospace {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.galeria-panel,
+.galeria-card {
+  background-color: var(--bg-carbon);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+/* Marco de exhibición y Zoom */
+.marco-obra {
+  min-height: 420px;
+  max-height: 620px;
+}
+
+#apod-image {
+  max-height: 620px;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+  cursor: zoom-in;
+}
+
+#apod-image.zoomed {
+  transform: scale(1.75);
+  cursor: zoom-out;
+}
+
+#imageViewerImage {
+  max-width: 100%;
+  max-height: calc(100vh - 9rem);
+  object-fit: contain;
+}
+
+.resultado-card {
+  color: inherit;
+  padding: 0;
+  overflow: hidden;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.resultado-card:hover,
+.resultado-card:focus-visible {
+  border-color: rgba(13, 202, 240, 0.8);
+  transform: translateY(-2px);
+}
+
+.resultado-preview {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background-color: #000;
+}
+
+.resultado-description {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+/* Salas de Exhibición (Cristal puede usar estas clases en <body>) */
+body.sala-default {
+  background: radial-gradient(circle at top, #181824 0%, #0b0b10 100%);
+}
+body.sala-nebulosa {
+  background: radial-gradient(circle at top, #2e1065 0%, #0b0b10 85%);
+}
+body.sala-galaxia {
+  background: radial-gradient(circle at top, #0c2d48 0%, #0b0b10 85%);
+}
+body.sala-planeta {
+  background: radial-gradient(circle at top, #431407 0%, #0b0b10 85%);
+}
+body.sala-sistema-solar {
+  background: radial-gradient(circle at top, #422006 0%, #0b0b10 85%);
+}
